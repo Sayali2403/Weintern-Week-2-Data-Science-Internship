@@ -65,7 +65,7 @@ Sales-Analysis-and-Prediction/
 │   ├── Week 2 -2.Exploratory Data Analysis.ipynb
 │   └── Week 2 -3.Sales Prediction Model.ipynb
 │
-├── Outputs/
+├── Output/
 │   └── Visualization images and analytical outputs
 │
 ├── Report/
@@ -116,4 +116,4 @@ The notebooks can be executed using Google Colab, which provides most of these l
 
 ## Submission
 
-This repository contains the datasets, three task-specific Jupyter notebooks, visualization outputs, final project report and presentation prepared for the WeIntern Week 2 Data Analytics Internship assignment.
+This repository contains the datasets, three task-specific Jupyter notebooks, visualization outputs, final project report and presentation prepared for the WeIntern Week 2 Data Science Internship assignment.
