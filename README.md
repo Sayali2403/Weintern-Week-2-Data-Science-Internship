@@ -112,13 +112,7 @@ The project uses the following Python libraries:
 - seaborn
 - scikit-learn
 
-Install the dependencies using:
-
-```bash
-pip install -r Week 2-requirements.txt
-```
-
-The notebooks can also be executed using Google Colab, which provides most of these libraries by default.
+The notebooks can be executed using Google Colab, which provides most of these libraries by default.
 
 ## Submission
 
