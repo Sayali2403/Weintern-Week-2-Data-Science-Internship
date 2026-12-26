@@ -88,9 +88,9 @@ The project was developed and executed using **Google Colab**.
 
 **Recommended execution order:**
 
-1. Task 1 – Data Cleaning
-2. Task 2 – Exploratory Data Analysis
-3. Task 3 – Sales Prediction Model
+1. Task 1 – Week_2_1_Data_Cleaning.ipynb
+2. Task 2 – Week_2_2_Exploratory_Data_Analysis.ipynb
+3. Task 3 – Week_2_3_Sales_Prediction_Model.ipynb
 
 For Tasks 2 and 3, use the cleaned datasets generated in Task 1.
 
@@ -115,7 +115,7 @@ The project uses the following Python libraries:
 Install the dependencies using:
 
 ```bash
-pip install -r requirements.txt
+pip install -r Week 2-requirements.txt
 ```
 
 The notebooks can also be executed using Google Colab, which provides most of these libraries by default.
